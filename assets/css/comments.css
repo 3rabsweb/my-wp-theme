@@ -1,0 +1,43 @@
+/* تنسيقات التعليقات — تُحمّل فقط في صفحة المقال عند فتح التعليقات */
+#cmb{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;margin:22px 0 12px;padding:9px;
+  border:2px solid var(--g);border-radius:10px;
+  background:#fff;color:var(--g);
+  font:700 16px/1.8 Cairo,Tahoma,sans-serif;cursor:pointer;
+}
+#cmb:hover,#cmb[aria-expanded=true]{background:var(--g);color:#fff}
+#cmb svg{width:22px;height:22px;transition:transform .3s}
+#cmb[aria-expanded=true] svg{transform:rotate(180deg)}
+#comments.cm-off{display:none}
+#comments h3,#comments h4{
+  margin:14px 0 12px;padding-right:10px;
+  border-right:4px solid var(--g);font-size:18px;
+}
+#comments ol{margin:0;padding:0;list-style:none}
+#comments li.comment{
+  margin:0 0 12px;padding:12px;
+  border:1px solid var(--border);border-radius:12px;background:var(--bg-soft);
+}
+#comments .comment-author{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--g)}
+#comments .comment-author img{width:40px;height:40px;border:2px solid var(--g);border-radius:50%;object-fit:cover}
+#comments .comment-metadata{font-size:12px;color:var(--muted);margin-top:4px}
+#comments .comment-content{margin:8px 0;overflow-wrap:break-word}
+#comments .reply a{
+  display:inline-block;padding:1px 16px;border:1px solid var(--g);
+  border-radius:20px;background:#fff;color:var(--g);font-size:13px;
+}
+#comments .reply a:hover{background:var(--g);color:#fff}
+#comments ol.children{margin:10px 20px 0 0;padding-right:10px;border-right:3px solid var(--g-soft)}
+#comments .comment-form input[type="text"],
+#comments .comment-form input[type="email"],
+#comments .comment-form input[type="url"],
+#comments .comment-form textarea{
+  width:100%;padding:10px 12px;border:1px solid var(--g-soft);
+  border-radius:8px;background:#fff;color:var(--text);font:inherit;
+}
+#comments .comment-form input[type="submit"]{
+  padding:9px 24px;border:0;border-radius:8px;
+  background:var(--g);color:#fff;font:700 16px/1.8 Cairo,Tahoma,sans-serif;cursor:pointer;
+}
+#comments .comment-form input[type="submit"]:hover{opacity:.9}
