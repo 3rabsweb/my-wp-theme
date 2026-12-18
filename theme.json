@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "1048px",
+      "wideSize": "1080px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "primary", "color": "#006233", "name": "الأخضر الرئيسي" },
+        { "slug": "primary-soft", "color": "#cfe0d7", "name": "أخضر هادئ" },
+        { "slug": "surface", "color": "#f8faf9", "name": "خلفية البطاقات" },
+        { "slug": "surface-alt", "color": "#f4f9f6", "name": "خلفية بديلة" },
+        { "slug": "border", "color": "#e3e9e6", "name": "حدود فاتحة" },
+        { "slug": "text", "color": "#222222", "name": "النص الأساسي" },
+        { "slug": "muted", "color": "#666666", "name": "نص ثانوي" },
+        { "slug": "white", "color": "#ffffff", "name": "أبيض" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Cairo, Tahoma, sans-serif",
+          "slug": "cairo",
+          "name": "Cairo"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "small", "size": "13px", "name": "صغير" },
+        { "slug": "normal", "size": "16px", "name": "عادي" },
+        { "slug": "medium", "size": "18px", "name": "متوسط" },
+        { "slug": "large", "size": "24px", "name": "كبير" },
+        { "slug": "x-large", "size": "32px", "name": "ضخم" }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "em", "rem", "%"]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#ffffff",
+      "text": "#222222"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--cairo)",
+      "fontSize": "16px",
+      "lineHeight": "1.8"
+    }
+  }
+}

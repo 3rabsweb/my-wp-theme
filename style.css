@@ -1,0 +1,21 @@
+/*
+Theme Name: Abraj
+Theme URI: https://example.com/abraj
+Author: Abraj Team
+Author URI: https://example.com
+Description: قالب ووردبريس عربي (RTL) احترافي للمحتوى العام، سريع وخفيف وآمن، مستوحى من تصميم المجلات العربية مع لمسة الزليج، متوافق مع Elementor وإضافات السيو والإعلانات.
+Version: 1.0.0
+Requires at least: 6.2
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: abraj
+Domain Path: /languages
+Tags: rtl-language-support, blog, news, custom-logo, custom-menu, custom-colors, featured-images, threaded-comments, full-width-template, theme-options, accessibility-ready
+*/
+
+/*
+ * يتم تحميل التنسيقات الفعلية عبر assets/css/main.css
+ * وذلك باستخدام wp_enqueue_style داخل inc/enqueue.php لضمان أقصى سرعة وكاش منظم.
+ */
